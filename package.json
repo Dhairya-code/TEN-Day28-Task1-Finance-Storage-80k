@@ -1,0 +1,10 @@
+{
+  "name": "day28-task1-finance-storage",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Day 28 Task 1: State Persistence Local Storage for Personal Finance Tracker (80,000 records)",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  }
+}

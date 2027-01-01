@@ -1,0 +1,7 @@
+{
+  "appName": "Personal Finance Tracker — Day 28 Task 1",
+  "port": 3053,
+  "totalRecords": 80000,
+  "pageSize": 24,
+  "maxQueryLength": 100
+}
